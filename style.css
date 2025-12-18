@@ -1,0 +1,278 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+header{
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    gap: 40px;
+
+
+}
+.headerleft{
+    display: flex;
+    align-items: center;
+
+}
+.logo{
+    padding: 22px 30px;
+    border-radius: 1px solid #ccc;
+
+}
+.headeraddress{
+    padding: 20px 30px;
+
+}
+.headeraddress h3{
+    font-size: 18px;
+    margin-bottom: 5px;
+
+}
+.headeraddress p{
+    font-size: 14px;
+}
+.searchbox{
+    flex-grow: 1;
+    display: flex;
+    border-radius: 15px;
+    border: 1px solid #f4f4f4;
+    background-color: #F8F8F8;
+}
+.searchbox button {
+    padding: 15px;
+    border: none;
+    background-color: transparent;
+
+}
+.searchbox input{
+    flex-grow: 1;
+    border: none;
+    background-color: transparent;
+}
+.searchbox input:focus{
+    outline: none;
+}
+.headerbtn{
+    display: flex;
+  margin-right: 40px;
+  gap: 40px;
+
+}
+.headerbtn button{
+    font-size: 16px;
+    padding: 15px;
+    background-color: transparent;
+    border: none;
+}
+.headerbtn button:last-child{
+    background-color: #0C831F;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+} 
+.bannersection{
+    max-width: 1280px;
+    margin: auto;
+
+}
+.bannersection img{
+    width: 100%;
+}
+
+
+.main{ 
+    max-width: 1170px;
+    text-align: center;
+    margin: auto;
+    border: 1px solid black;
+
+}
+.main h1{
+    color: red;
+    font-size: 25px;
+}
+.banner{
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1280px;
+    margin: auto;
+}
+.banneritem{
+    flex-basis: 28%;
+    margin: 1%;
+
+}
+.banneritem img{
+    width: 100%;
+} 
+.categorysection{
+    display: flex;
+    flex-wrap: wrap;
+     max-width: 1280px;
+    margin: auto;
+    
+}
+.categoryitem{
+    flex-basis: 10%;
+}
+.categoryitem img{
+    width: 100%;
+}
+
+.headingrow{
+    font-size: 22px;
+}
+.headingrow a{
+    color: #328839;
+    font-size: 18px;
+
+}
+.productsection{
+    
+      max-width: 1280px;
+    margin: auto;
+    
+
+}
+.productrow{
+    
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px 0px;
+    gap: 2%;
+
+}
+.productitem{
+    
+    flex-basis:15% ;
+    border: 1px solid #ccc;
+    box-shadow: 0px 0px 10px 2px #ccc;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+.productimg{
+    text-align: center;
+    padding: 15px;
+}
+.productimg p{
+    background-color: #F8f8f8;
+    display: flex;
+    padding: 5px;
+    justify-content: center;
+    width: 60px;
+    gap: 5px;
+
+    text-align: left;
+    font-size: 12px;
+}
+.productcontent{
+    padding: 15px;
+    padding-top: 0px;
+
+}
+.productcontent h3{
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+.productcontent p{
+    font-size: 10px;
+    color: #848080;
+
+}
+.btnprice{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+     color: black;
+
+}
+.btnprice p{
+    color: black;
+    font-weight: bold;
+
+    
+}
+.btnbtn{
+    border: 1px solid #0C831F ;
+    background-color:#f7fff9 ;
+    padding: 5px 15px;
+    border-radius: 10px;
+
+}
+.footermid{
+     max-width: 1280px;
+    margin: auto;
+    background-color: #FFFFFF;
+
+}
+.footermid-row1{
+    width: 100%;
+    display: flex;
+    gap: 40px;
+}
+.footermid-left{
+    flex-basis: 30%;
+
+}
+.footermid-left{
+    margin-bottom: 10px;
+}
+.footermid-left h3{
+    margin-bottom: 30px;
+}
+
+.footermid-right{
+    flex-basis: 70%;
+}
+.usefulllinks{
+    display: flex;
+
+}
+.usefulllinks ul{
+    flex-basis: 33%;
+    list-style: none;
+}
+
+.usefulllinks ul li a{
+    font-size: 14px;
+    display: block;
+    margin-bottom: 15px;
+    color: rgb(102, 102, 102);
+
+}
+.categoriesheading{
+    display: flex;
+     margin-bottom: 20px;
+     gap: 15px;
+    align-items: center;
+}
+.FooterLinks__List{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+.FooterLinks__List li{
+    flex-basis: 30%;
+    list-style: none;
+
+}
+.FooterLinks__List li a{
+    
+    
+     font-size: 14px;
+    display: block;
+    margin-bottom: 15px;
+    color: rgb(102, 102, 102);
+}
+.footermid{
+    margin-top: 0px;
+}
+
